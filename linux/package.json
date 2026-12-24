@@ -1,0 +1,55 @@
+{
+  "name": "task-manager",
+  "productName": "Task manager",
+  "version": "1.2.1",
+  "description": "Tasks, reminders and focus timer",
+  "main": "src/main.js",
+  "author": {
+    "name": "Task manager",
+    "email": "task-manager@example.com"
+  },
+  "homepage": "https://github.com/im-ajax/Task-Manager",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --linux"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.taskmanager.desktop",
+    "files": [
+      "src/**/*"
+    ],
+    "electronLanguages": [
+      "en-US"
+    ],
+    "publish": null,
+    "linux": {
+      "target": [
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "category": "Office",
+      "icon": "src/icon.png",
+      "executableName": "task-manager",
+      "synopsis": "Tasks, reminders and focus timer",
+      "artifactName": "Task-manager-linux.${ext}",
+      "syncDesktopName": true
+    }
+  },
+  "desktopName": "task-manager.desktop"
+}

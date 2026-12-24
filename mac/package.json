@@ -1,0 +1,47 @@
+{
+  "name": "task-manager",
+  "productName": "Task manager",
+  "version": "1.2.1",
+  "description": "Tasks, reminders and focus timer",
+  "main": "src/main.js",
+  "author": {
+    "name": "Task manager",
+    "email": "task-manager@example.com"
+  },
+  "homepage": "https://github.com/im-ajax/Task-Manager",
+  "license": "UNLICENSED",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --mac"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "^26.18.0"
+  },
+  "build": {
+    "appId": "com.taskmanager.desktop",
+    "files": [
+      "src/**/*"
+    ],
+    "electronLanguages": [
+      "en"
+    ],
+    "publish": null,
+    "mac": {
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64",
+            "x64"
+          ]
+        }
+      ],
+      "category": "public.app-category.productivity",
+      "icon": "src/icon.png",
+      "identity": "-",
+      "artifactName": "Task-manager-mac-${arch}.${ext}"
+    }
+  }
+}
