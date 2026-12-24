@@ -1,0 +1,11 @@
+# signing keys must never be uploaded
+*.jks
+*.keystore
+# built files and downloads
+node_modules/
+dist/
+out/
+android/www/
+*.apk
+*.exe
+*.idsig
